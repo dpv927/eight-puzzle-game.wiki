@@ -6,7 +6,7 @@
 
 ## Pages
 Here are the different topics:
-- <a href="">Algorithm A*</a>
+- <a href="https://github.com/dpv927/eight-puzzle-game/wiki/A*-Algorithm">Algorithm A*</a>
 - <a href="">Nodes</a>
 - <a href="">Queques</a>
 
