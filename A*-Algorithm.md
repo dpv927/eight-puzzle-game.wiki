@@ -1,4 +1,3 @@
-# A* Algorithm
 The first algorithm that was chosen for this project was the ``A* Algorithm``, either because calculating the heuristics of the problem or the various formulas that need to be applied were challenging.
 
 If you don't know what this algorithm is about, you can take a look at some web pages like <a href="https://en.wikipedia.org/wiki/A*_search_algorithm">this one</a> that explain what this search technique consists of. As previously mentioned, this algorithm ``requires a heuristic function and an evaluation function`` for each state of the game.
